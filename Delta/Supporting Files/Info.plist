@@ -19,7 +19,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>Delta iCloud</string>
+	<string>Delta</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
