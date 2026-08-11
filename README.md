@@ -54,7 +54,7 @@ Delta is an iOS application that allows you to emulate and play video games for 
 - Delta Sync
     - Sync your games, game saves, save states, cheats, controller skins, and controller mappings between devices.
     - View version histories of everything you sync and optionally restore them to earlier versions.
-    - Supports both Google Drive and Dropbox.
+    - Supports iCloud Drive, Google Drive, and Dropbox.
 - Hold Button
     - Choose buttons for Delta to hold down on your behalf, freeing up your thumbs to press other buttons instead.
     - Perfect for games that typically require one button be held down constantly (ex: run button in Mario games, or the A button in Mario Kart).

@@ -4,8 +4,22 @@
 <dict>
 	<key>ALTDeviceID</key>
 	<string>00008110-000A68390A82801E</string>
+	<key>NSUbiquitousContainers</key>
+	<dict>
+		<key>iCloud.br3dev.deltaicloud</key>
+		<dict>
+			<key>NSUbiquitousContainerIsDocumentScopePublic</key>
+			<true/>
+			<key>NSUbiquitousContainerName</key>
+			<string>Delta Sync</string>
+			<key>NSUbiquitousContainerSupportedFolderLevels</key>
+			<string>Any</string>
+		</dict>
+	</dict>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Delta iCloud</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>

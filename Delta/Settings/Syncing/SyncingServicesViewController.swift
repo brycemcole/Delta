@@ -159,15 +159,26 @@ extension SyncingServicesViewController
 {
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell
     {
-        let cell = super.tableView(tableView, cellForRowAt: indexPath)
-        
-        switch Section.allCases[indexPath.section]
+        let section = Section.allCases[indexPath.section]
+        let cell: UITableViewCell
+
+        if section == .service
+        {
+            cell = UITableViewCell(style: .default, reuseIdentifier: nil)
+        }
+        else
+        {
+            cell = super.tableView(tableView, cellForRowAt: indexPath)
+        }
+
+        switch section
         {
         case .syncing:
             cell.textLabel?.text = NSLocalizedString("Syncing", comment: "")
             
         case .service:
             let service = SyncManager.Service.allCases[indexPath.row]
+            cell.textLabel?.text = service.localizedName
             cell.accessoryType = (service == self.selectedSyncingService) ? .checkmark : .none
             
         case .account:
@@ -288,6 +299,7 @@ extension SyncingServicesViewController
         switch section
         {
         case let section where self.isSectionHidden(section): return 0
+        case .service: return SyncManager.Service.allCases.count
         case .account where SyncManager.shared.coordinator?.account?.emailAddress == nil: return 1
         default: return super.tableView(tableView, numberOfRowsInSection: section.rawValue)
         }

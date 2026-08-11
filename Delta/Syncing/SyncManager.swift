@@ -41,12 +41,14 @@ extension SyncManager
     
     enum Service: String, CaseIterable
     {
+        case iCloudDrive = "com.brycecole.Harmony.iCloudDrive"
         case googleDrive = "com.rileytestut.Harmony.Drive"
         case dropbox = "com.rileytestut.Harmony.Dropbox"
         
         var localizedName: String {
             switch self
             {
+            case .iCloudDrive: return NSLocalizedString("iCloud Drive", comment: "")
             case .googleDrive: return NSLocalizedString("Google Drive", comment: "")
             case .dropbox: return NSLocalizedString("Dropbox", comment: "")
             }
@@ -55,6 +57,7 @@ extension SyncManager
         var service: Harmony.Service {
             switch self
             {
+            case .iCloudDrive: return ICloudDriveService.shared
             case .googleDrive: return DriveService.shared
             case .dropbox: return DropboxService.shared
             }

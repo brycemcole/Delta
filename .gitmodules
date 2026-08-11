@@ -3,7 +3,7 @@
 	url = git@github.com:rileytestut/DeltaCore.git
 [submodule "Cores/SNESDeltaCore"]
 	path = Cores/SNESDeltaCore
-	url = git@github.com:rileytestut/SNESDeltaCore.git
+	url = https://github.com/brycemcole/SNESDeltaCore.git
 [submodule "External/Roxas"]
 	path = External/Roxas
 	url = git@github.com:rileytestut/Roxas.git
